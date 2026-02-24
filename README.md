@@ -1,8 +1,8 @@
-# TapInvest: AI Powered Social Trading & Multi-Asset Investing Platform
+# TAP Invest: AI Powered Social Trading & Multi-Asset Investing Platform
 
 Modern investing is evolving toward intelligent automation, multi-asset diversification, and blockchain-verified ownership systems.
 
-**TapInvest** is an AI investing platform designed to integrate social trading, automated trading strategies, tokenized assets, prediction markets, and secure digital wallet infrastructure within a unified ecosystem.
+**TAP Invest** is an AI investing platform designed to integrate social trading, automated trading strategies, tokenized assets, prediction markets, and secure digital wallet infrastructure within a unified ecosystem.
 
 Official Platform: https://tapinvest.com
 
@@ -19,13 +19,13 @@ Retail investors increasingly require:
 - Blockchain based ownership verification  
 - Secure authentication and encryption standards  
 
-Traditional brokerages and crypto exchanges operate in silos. TapInvest approaches investing as an integrated system that combines AI analytics, community-driven strategy discovery, and blockchain registry infrastructure.
+Traditional brokerages and crypto exchanges operate in silos. TAP Invest approaches investing as an integrated system that combines AI analytics, community-driven strategy discovery, and blockchain registry infrastructure.
 
 ---
 
 ## AI Portfolio Analysis & Intelligent Automation
 
-TapInvest incorporates AI-driven portfolio analytics to support:
+TAP Invest incorporates AI-driven portfolio analytics to support:
 
 - Risk management tools  
 - Predictive market insights  
@@ -35,7 +35,7 @@ TapInvest incorporates AI-driven portfolio analytics to support:
 
 Machine learning systems analyze correlations, volatility trends, and cross-asset behavior to improve portfolio diversification across multiple markets.
 
-By integrating intelligent automation, TapInvest enhances data-driven decision making rather than relying solely on manual trading inputs.
+By integrating intelligent automation, TAP Invest enhances data-driven decision making rather than relying solely on manual trading inputs.
 
 Learn more about the AI investing platform: https://tapinvest.com
 
@@ -50,7 +50,7 @@ Social trading enables investors to:
 - Monitor signals and alerts  
 - Participate in collaborative investing environments  
 
-TapInvest integrates a social trading framework that connects strategy creators with investors seeking diversified exposure.
+TAP Invest integrates a social trading framework that connects strategy creators with investors seeking diversified exposure.
 
 This marketplace-based structure combines community insight with automated trading strategies to create scalable portfolio management systems.
 
@@ -65,7 +65,7 @@ Diversification now extends across:
 - Tokenized real-world assets  
 - Predictive market instruments  
 
-TapInvest supports multi asset investing within a single platform environment, reducing the need for fragmented tools and disconnected accounts.
+TAP Invest supports multi asset investing within a single platform environment, reducing the need for fragmented tools and disconnected accounts.
 
 This architecture allows unified portfolio tracking and consolidated performance analytics.
 
@@ -81,9 +81,9 @@ Asset tokenization introduces:
 - Asset provenance tracking  
 - Global market accessibility  
 
-TapInvest integrates blockchain-based systems that support tokenized asset participation alongside traditional and digital markets.
+TAP Invest integrates blockchain-based systems that support tokenized asset participation alongside traditional and digital markets.
 
-By combining AI portfolio analytics with blockchain registry mechanisms, TapInvest bridges centralized and decentralized financial infrastructure.
+By combining AI portfolio analytics with blockchain registry mechanisms, TAP Invest bridges centralized and decentralized financial infrastructure.
 
 ---
 
@@ -93,7 +93,7 @@ Prediction markets function as decentralized forecasting systems powered by coll
 
 When combined with AI portfolio analysis and automated execution logic, predictive markets can contribute to dynamic asset allocation strategies.
 
-TapInvest incorporates intelligent automation systems designed to respond to evolving market conditions using data-informed insights.
+TAP Invest incorporates intelligent automation systems designed to respond to evolving market conditions using data-informed insights.
 
 ---
 
@@ -106,13 +106,13 @@ Financial infrastructure requires strong safeguards, including:
 - Custody frameworks  
 - Compliance-aware systems  
 
-TapInvest emphasizes secure digital wallet integration and blockchain-based verification to support long-term asset protection.
+TAP Invest emphasizes secure digital wallet integration and blockchain-based verification to support long-term asset protection.
 
 ---
 
 ## Platform Summary
 
-TapInvest integrates:
+TAP Invest integrates:
 
 - AI powered portfolio analysis  
 - Social trading systems  
